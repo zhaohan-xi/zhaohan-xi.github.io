@@ -4,4 +4,4 @@ date: 2026-04-30
 inline: true
 ---
 
-Three papers accepted by **ICML'2026**. Subjects: (1) [Multi-Agent in Digital Health](https://icml.cc/virtual/2026/poster/65768), (2) [Threat Hunting Benchmark](https://icml.cc/virtual/2026/poster/63798), (3) Spotlight (2.2% acceptance rate) [Multi-Agent Uncertainty & Reinforcement Learning](https://icml.cc/virtual/2026/poster/65638).
+**[Paper]** Three papers accepted by **ICML'2026**. Topic: (1) Multi-Agent; Digital Health. (2) Cyber Threat Intelligence; Benchmark. (3) (Spotlight, 2.2% acceptance rate) Multi-Agent; Uncertainty Quantification; Policy Optimization. ([paper](https://icml.cc/virtual/2026/poster/65768),[paper](https://icml.cc/virtual/2026/poster/63798),[paper](https://icml.cc/virtual/2026/poster/65638))
