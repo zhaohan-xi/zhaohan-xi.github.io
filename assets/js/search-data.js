@@ -406,13 +406,13 @@ ninja.data = [{
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
             },},{id: "news-paper-one-paper-accepted-by-iclr-2026-topic-llm-counterfactual-benchmark-link",
-          title: '\[Paper\] One paper accepted by ICLR’2026. Topic: LLM; Counterfactual; Benchmark (link).',
+          title: '[Paper] One paper accepted by ICLR’2026. Topic: LLM; Counterfactual; Benchmark (link).',
           description: "",
-          section: "News",},{id: "news-paper-three-papers-accepted-by-icml-2026-topic-1-multi-agent-digital-health-paper-2-cyber-threat-intelligence-benchmark-paper-3-spotlight-2-2-acceptance-rate-multi-agent-uncertainty-quantification-policy-optimization-paper",
-          title: '\[Paper\] Three papers accepted by ICML’2026. Topic: (1) Multi-Agent; Digital Health (paper). (2)...',
+          section: "News",},{id: "news-paper-three-papers-accepted-by-icml-2026-topic-1-multi-agent-digital-health-link-2-cyber-threat-intelligence-benchmark-link-3-spotlight-2-2-acceptance-rate-multi-agent-uncertainty-quantification-policy-optimization-link",
+          title: '[Paper] Three papers accepted by ICML’2026. Topic: (1) Multi-Agent; Digital Health (link). (2)...',
           description: "",
           section: "News",},{id: "news-award-i-ve-been-awarded-a-cce-grant-to-build-an-ai-assisted-app-for-head-and-neck-cancer-patients-with-uhs-and-upstate-medical",
-          title: '\[Award\] I’ve been awarded a CCE grant to build an AI-assisted app for...',
+          title: '[Award] I’ve been awarded a CCE grant to build an AI-assisted app for...',
           description: "",
           section: "News",},{id: "news-paper-one-paper-accepted-by-emnlp-2026-main-conference-topic-ai-for-education-benchmark-reasoning-diagnostics-link",
           title: '\[Paper\] One paper accepted by EMNLP’2026 main conference. Topic: AI for Education; Benchmark;...',
