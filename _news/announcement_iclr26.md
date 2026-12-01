@@ -4,4 +4,4 @@ date: 2026-01-26
 inline: true
 ---
 
-**`[Paper]`** One paper accepted by **ICLR'2026**. Topic: LLM; Counterfactual; Benchmark. ([paper](https://iclr.cc/virtual/2026/poster/10007238))
+**`\[Paper\]`** One paper accepted by **ICLR'2026**. Topic: LLM; Counterfactual; Benchmark. ([paper](https://iclr.cc/virtual/2026/poster/10007238))
