@@ -417,7 +417,7 @@ ninja.data = [{
           section: "News",},{id: "news-paper-one-paper-accepted-by-emnlp-2026-main-conference-topic-ai-for-education-benchmark-reasoning-diagnostics-link",
           title: '\[Paper\] One paper accepted by EMNLP’2026 main conference. Topic: AI for Education; Benchmark;...',
           description: "",
-          section: "News",},{id: "news-paper-one-paper-accepted-by-npj-health-systems-topic-clinical-llm-negative-control-outcome-nco-clp-1ra-anti-obesity-benchmark",
+          section: "News",},{id: "news-paper-one-paper-accepted-by-npj-health-systems-topic-clinical-llm-negative-control-outcome-nco-glp-1ra-anti-obesity",
           title: '\[Paper\] One paper accepted by NPJ Health Systems. Topic: Clinical LLM; Negative Control...',
           description: "",
           section: "News",},{id: "projects-project-1",
